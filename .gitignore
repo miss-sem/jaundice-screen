@@ -1,0 +1,44 @@
+# --- Secrets: never commit ---
+app/src/config.ts
+.env
+*.env
+.env.*
+!.env.example
+
+# --- Data and model files: kept on Kaggle / Hugging Face, not in git ---
+ml/data/raw/**
+!ml/data/raw/README.md
+!ml/data/raw/*/
+!ml/data/raw/*/.gitkeep
+ml/data/preprocess/images/**
+!ml/data/preprocess/images/*/
+!ml/data/preprocess/images/*/.gitkeep
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+checkpoints/
+outputs/
+# app images that are part of the app itself are allowed
+!app/android/**/*.png
+!app/ios/**/*.png
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# --- Node / React Native (app/.gitignore has the full list) ---
+node_modules/
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
