@@ -5,27 +5,14 @@ app/src/config.ts
 .env.*
 !.env.example
 
-# --- Data and model files: kept on Kaggle / Hugging Face, not in git ---
-ml/data/raw/**
-!ml/data/raw/README.md
-!ml/data/raw/*/
-!ml/data/raw/*/.gitkeep
-
-
-*.jpg
-*.jpeg
-*.png
-*.webp
-*.heic
+# --- Model files: kept on Hugging Face, not in git ---
+# (dataset images in ml/data/ ARE committed: the repo is private)
 *.safetensors
 *.bin
 *.pt
 *.ckpt
 checkpoints/
 outputs/
-# app images that are part of the app itself are allowed
-!app/android/**/*.png
-!app/ios/**/*.png
 
 # --- Python ---
 __pycache__/

@@ -5,8 +5,8 @@ expects, and decides whether an uploaded photo is usable at all. Settings are in
 `preprocess_config.json`. This is the **master copy**: the training notebook uploads both files to
 Hugging Face with each model version, and the server downloads them from there.
 
-`images/` holds the preprocessed output in the same `jaundice/` and `normal/` layout as `../raw/`.
-**Image files are git-ignored.**
+`images/` holds the preprocessed output in the same `jaundice/` and `normal/` layout as `../raw/`,
+committed to this private repo along with `manifest.csv` and `dataset_info.json`.
 
 ## Pipeline (`preprocess(img, cfg)`)
 1. Fix phone rotation (EXIF) and convert to RGB.

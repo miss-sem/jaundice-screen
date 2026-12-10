@@ -6,7 +6,7 @@ Everything on the model side of JaundiceScreen. Training and serving run as note
 ```
 ml/
 ├── data/
-│   ├── raw/          # original dataset images: jaundice/ and normal/ (downloaded, not committed)
+│   ├── raw/          # original dataset images: jaundice/ and normal/
 │   └── preprocess/   # preprocess.py + preprocess_config.json, and images/ for the processed output
 └── notebooks/
     ├── 01_train_evaluate_publish.ipynb   # preprocess, fine-tune, evaluate, push to Hugging Face
@@ -14,7 +14,7 @@ ml/
 ```
 
 ## The flow
-1. **Get the data:** download the dataset into `data/raw/jaundice/` and `data/raw/normal/`
+1. **The data:** the original images are in `data/raw/jaundice/` and `data/raw/normal/`
    (see [data/raw/README.md](data/raw/README.md)).
 2. **Preprocess:** `data/preprocess/preprocess.py` crops each photo to the skin, resizes it to
    896 × 896 and normalises the lighting without touching colour. Output goes to
@@ -34,4 +34,4 @@ ml/
 - The same preprocessing must be used for training and serving. Never copy it into a notebook.
 - Update [../docs/model-card.md](../docs/model-card.md) after every training run.
 - Secrets (`API_KEY`, `HF_TOKEN`) come from Kaggle **Add-ons → Secrets**, never from notebook text.
-- Clear notebook outputs that show photos before committing (**Edit → Clear All Outputs**).
+- Keep the repo private: it contains photos of real infants.

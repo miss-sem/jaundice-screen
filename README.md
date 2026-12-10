@@ -45,8 +45,8 @@ More detail: [docs/architecture.md](docs/architecture.md) and [docs/api.md](docs
 | Folder | What's inside | Main owner |
 |---|---|---|
 | `app/` | React Native app (Android first) | App developer |
-| `ml/data/raw/` | Original dataset images (downloaded, not committed) | Model trainer |
-| `ml/data/preprocess/` | Preprocessing code and the preprocessed images (images not committed) | Model trainer |
+| `ml/data/raw/` | Original dataset images | Model trainer |
+| `ml/data/preprocess/` | Preprocessing code and the preprocessed images | Model trainer |
 | `ml/notebooks/` | Kaggle notebooks: train, evaluate and publish; serve | Model trainer |
 | `docs/` | Architecture, API format, server guide, model card | Both |
 
@@ -102,8 +102,9 @@ version, so the server always uses the same preprocessing the model was trained 
 ## Data
 - Source: _dataset name, link and licence: fill in from `ml/data/raw/README.md`_
 - Classes: `jaundice/`, `normal/`
-- Images are **not stored in this repo**. Download them into `ml/data/raw/`. Preprocessing
-  writes its output to `ml/data/preprocess/images/`.
+- The original images are in `ml/data/raw/` and the preprocessed ones in
+  `ml/data/preprocess/images/`. They are committed because this repo is **private**: keep it
+  private, since git history would expose the photos even if they were deleted later.
 - Training, validation and test sets should be split by baby, not by photo, so the same baby
   never appears in more than one set.
 
@@ -117,7 +118,8 @@ version, so the server always uses the same preprocessing the model was trained 
 
 ## Privacy and safety
 - Photos are processed in memory on the server and never saved. The app does not store them.
-- No images, model weights, API keys or tokens are committed to this repo.
+- Dataset images are kept only in this private repo. No model weights, API keys or tokens are
+  committed.
 - The app shows a screening disclaimer and danger signs with every result.
 
 ## Contributing
@@ -125,7 +127,7 @@ version, so the server always uses the same preprocessing the model was trained 
 2. Keep commits small, with messages in the imperative ("Add danger signs to result screen").
 3. Open a pull request with what changed and how you tested it.
 4. The other team member reviews it, then squash-merge it into `main`.
-5. Never commit `app/src/config.ts`, images, model weights or keys.
+5. Never commit `app/src/config.ts`, model weights or keys.
 
 ## Team
 | Name | Role |
