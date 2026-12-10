@@ -1,57 +1,57 @@
 {
-  "size": 896,
-  "crop_mode": "skin_box",
-  "window_frac": 0.5,
   "box_margin": 0.08,
-  "skin_min_frac": 0.03,
-  "skin_fill_frac": 0.7,
-  "skin_work_size": 320,
-  "skin": {
-    "cr": [
-      140,
-      185
-    ],
-    "cb": [
-      77,
-      125
-    ],
-    "s": [
-      55,
-      200
-    ],
-    "v_min": 45,
-    "h_max": 19
+  "clahe": true,
+  "clahe_blend": 0.5,
+  "clahe_clip": 1.5,
+  "clahe_grid": 8,
+  "crop_mode": "skin_box",
+  "denoise": true,
+  "gate": {
+    "blur_min": 12.0,
+    "bright_min_L": 235,
+    "dark_max_L": 35,
+    "min_side": 200,
+    "skin_min_frac": 0.08
   },
-  "resize_mode": "pad",
+  "luma_gain_range": [
+    0.8,
+    1.3
+  ],
+  "luma_normalize": true,
+  "luma_target": 140,
+  "luma_tolerance": 20,
   "pad_color": [
     128,
     128,
     128
   ],
   "reference_white_balance": true,
+  "resize_mode": "pad",
+  "sharpen": false,
+  "size": 896,
+  "skin": {
+    "cb": [
+      77,
+      125
+    ],
+    "cr": [
+      140,
+      185
+    ],
+    "h_max": 19,
+    "s": [
+      55,
+      200
+    ],
+    "v_min": 45
+  },
+  "skin_fill_frac": 0.7,
+  "skin_min_frac": 0.03,
+  "skin_work_size": 320,
   "wb_gain_range": [
     0.7,
     1.4
   ],
   "white_balance": false,
-  "denoise": true,
-  "luma_normalize": true,
-  "luma_target": 140,
-  "luma_tolerance": 20,
-  "luma_gain_range": [
-    0.8,
-    1.3
-  ],
-  "clahe": true,
-  "clahe_clip": 1.5,
-  "clahe_blend": 0.5,
-  "clahe_grid": 8,
-  "sharpen": false,
-  "gate": {
-    "min_side": 200,
-    "dark_max_L": 35,
-    "bright_min_L": 235,
-    "skin_min_frac": 0.08,
-    "blur_min": 12.0
-  }
+  "window_frac": 0.5
 }

@@ -10,9 +10,8 @@ ml/data/raw/**
 !ml/data/raw/README.md
 !ml/data/raw/*/
 !ml/data/raw/*/.gitkeep
-ml/data/preprocess/images/**
-!ml/data/preprocess/images/*/
-!ml/data/preprocess/images/*/.gitkeep
+
+
 *.jpg
 *.jpeg
 *.png

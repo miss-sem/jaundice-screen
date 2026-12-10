@@ -1,7 +1,6 @@
 # Raw data
 
-The original, unprocessed dataset images. **Image files are git-ignored**: only this README and
-the empty class folders are committed.
+
 
 ```
 raw/
