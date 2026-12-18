@@ -1,0 +1,40 @@
+{
+  "labels": [
+    "Normal",
+    "Jaundice"
+  ],
+  "prompt": "Classify the provided newborn image into exactly one of these two classes: Normal or Jaundice. Reply with only the class name: Normal or Jaundice.",
+  "threshold": 0.4687906503677368,
+  "max_side": 896,
+  "base_model": "unsloth/medgemma-4b-it-unsloth-bnb-4bit",
+  "preprocessed": true,
+  "run_id": "20261218-0933_iter08",
+  "data_version": "v1",
+  "git_commit": "32a1ba5204363a9cb70b9fdb322e2cf5c2e03a16",
+  "metrics": {
+    "val_auc": 0.8837,
+    "test_auc": 0.852,
+    "colour_baseline_test_auc": 0.5605,
+    "lighting_only_test_auc": 0.6068,
+    "test_sensitivity_tuned": 0.8387,
+    "test_specificity_tuned": 0.6941,
+    "test_precision_tuned": 0.5,
+    "test_recall_tuned": 0.8387,
+    "test_f1_tuned": 0.6265,
+    "test_macro_f1_tuned": 0.7092,
+    "test_precision_at_0.5": 0.52,
+    "test_recall_at_0.5": 0.8387,
+    "test_f1_at_0.5": 0.642,
+    "n_test": 116,
+    "n_val": 112,
+    "n_train": 822,
+    "val_auc_by_epoch": [
+      0.7067,
+      0.8234,
+      0.8658,
+      0.8806,
+      0.8837
+    ],
+    "best_epoch": 5
+  }
+}
