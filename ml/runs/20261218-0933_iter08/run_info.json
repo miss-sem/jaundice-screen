@@ -1,0 +1,76 @@
+{
+  "run_id": "20261218-0933_iter08",
+  "run_name": "iter08",
+  "notes": "first run on offline-augmented data",
+  "finished_utc": "2026-12-18T13:25:33+00:00",
+  "github_repo": "miss-sem/jaundice-screen",
+  "git_ref": "main",
+  "git_commit": "32a1ba5204363a9cb70b9fdb322e2cf5c2e03a16",
+  "data_version": "v1",
+  "dataset_info": {
+    "data_version": "v1",
+    "created": "2026-12-11T15:09:28",
+    "random_seed": 42,
+    "split_fracs": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "image_size": 896,
+    "format": "jpg",
+    "jpeg_quality": 95,
+    "preprocess_config_sha256": "ef0a3a4a7223ac95dc8b98dcef3ff33599d4ce5a92c118eb20706e0796423585",
+    "preprocess_py_sha256": "065fdeb436bc7dfbdd69da27c009843dc46d2b6a180ef9bcd23d41c99e7c680e",
+    "augmentation": {
+      "applied_to": "train only",
+      "copies_per_image": 2,
+      "balance_mode": "undersample",
+      "rotate_90": true,
+      "mirror": true,
+      "crop_range": [
+        0.8,
+        1.0
+      ],
+      "colour_changes": false
+    },
+    "raw_unique": {
+      "Normal": 558,
+      "Jaundice": 197,
+      "dropped_in_both_classes": 0
+    },
+    "dropped_by_undersampling": {
+      "Normal": 253,
+      "Jaundice": 0
+    },
+    "counts": {
+      "test": {
+        "Jaundice": 31,
+        "Normal": 85
+      },
+      "train": {
+        "Jaundice": 411,
+        "Normal": 411
+      },
+      "validation": {
+        "Jaundice": 29,
+        "Normal": 83
+      }
+    },
+    "augmented_train_images": 548,
+    "failed": 0
+  },
+  "base_model": "unsloth/medgemma-4b-it-unsloth-bnb-4bit",
+  "hyperparameters": {
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "batch_size": 2,
+    "grad_accum": 8,
+    "lora_r": 8,
+    "lora_alpha": 32,
+    "lora_dropout": 0.1,
+    "seed": 42
+  },
+  "best_checkpoint": "checkpoint-260",
+  "hf_path": "https://huggingface.co/Anastasia10/jaundice-medgemma-lora_1/tree/main/runs/20261218-0933_iter08",
+  "promoted_to_root": true
+}
