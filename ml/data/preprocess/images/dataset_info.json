@@ -1,6 +1,6 @@
 {
-  "data_version": "v1",
-  "created": "2026-12-21T10:01:43",
+  "data_version": "v2",
+  "created": "2026-12-21T11:06:29",
   "random_seed": 42,
   "split_fracs": {
     "train": 0.7,
@@ -14,8 +14,8 @@
   "preprocess_py_sha256": "065fdeb436bc7dfbdd69da27c009843dc46d2b6a180ef9bcd23d41c99e7c680e",
   "augmentation": {
     "applied_to": "train only",
-    "copies_per_image": 2,
-    "balance_mode": "undersample",
+    "copies_per_image": 1,
+    "balance_mode": "upsample",
     "rotate_90": true,
     "mirror": true,
     "crop_range": [
@@ -30,7 +30,7 @@
     "dropped_in_both_classes": 0
   },
   "dropped_by_undersampling": {
-    "Normal": 253,
+    "Normal": 0,
     "Jaundice": 0
   },
   "counts": {
@@ -39,14 +39,14 @@
       "Normal": 85
     },
     "train": {
-      "Jaundice": 411,
-      "Normal": 411
+      "Jaundice": 780,
+      "Normal": 780
     },
     "validation": {
       "Jaundice": 29,
       "Normal": 83
     }
   },
-  "augmented_train_images": 548,
+  "augmented_train_images": 1033,
   "failed": 0
 }
