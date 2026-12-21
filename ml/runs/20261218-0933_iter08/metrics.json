@@ -1,0 +1,26 @@
+{
+  "val_auc": 0.8837,
+  "test_auc": 0.852,
+  "colour_baseline_test_auc": 0.5605,
+  "lighting_only_test_auc": 0.6068,
+  "test_sensitivity_tuned": 0.8387,
+  "test_specificity_tuned": 0.6941,
+  "test_precision_tuned": 0.5,
+  "test_recall_tuned": 0.8387,
+  "test_f1_tuned": 0.6265,
+  "test_macro_f1_tuned": 0.7092,
+  "test_precision_at_0.5": 0.52,
+  "test_recall_at_0.5": 0.8387,
+  "test_f1_at_0.5": 0.642,
+  "n_test": 116,
+  "n_val": 112,
+  "n_train": 822,
+  "val_auc_by_epoch": [
+    0.7067,
+    0.8234,
+    0.8658,
+    0.8806,
+    0.8837
+  ],
+  "best_epoch": 5
+}
