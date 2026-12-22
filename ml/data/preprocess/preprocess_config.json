@@ -4,6 +4,7 @@
   "clahe_blend": 0.5,
   "clahe_clip": 1.5,
   "clahe_grid": 8,
+  "colour_normalisation": "gray_world",
   "crop_mode": "skin_box",
   "denoise": true,
   "gate": {
@@ -52,6 +53,7 @@
     0.7,
     1.4
   ],
+  "wb_percentile": 99,
   "white_balance": false,
   "window_frac": 0.5
 }

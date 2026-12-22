@@ -1,20 +1,15 @@
 {
-  "data_version": "v2",
-  "created": "2026-12-21T11:06:29",
+  "data_version": "v3",
+  "created": "2026-12-22T06:10:19+00:00",
+  "split_mode": "file",
   "random_seed": 42,
-  "split_fracs": {
-    "train": 0.7,
-    "validation": 0.15,
-    "test": 0.15
-  },
-  "image_size": 896,
-  "format": "jpg",
-  "jpeg_quality": 95,
-  "preprocess_config_sha256": "ef0a3a4a7223ac95dc8b98dcef3ff33599d4ce5a92c118eb20706e0796423585",
-  "preprocess_py_sha256": "065fdeb436bc7dfbdd69da27c009843dc46d2b6a180ef9bcd23d41c99e7c680e",
+  "train_frac": 0.7,
+  "val_frac": 0.15,
+  "colour_normalisation": "gray_world",
   "augmentation": {
     "applied_to": "train only",
     "copies_per_image": 1,
+    "max_extra_per_image": 2,
     "balance_mode": "upsample",
     "rotate_90": true,
     "mirror": true,
@@ -24,29 +19,35 @@
     ],
     "colour_changes": false
   },
-  "raw_unique": {
-    "Normal": 558,
-    "Jaundice": 197,
-    "dropped_in_both_classes": 0
-  },
-  "dropped_by_undersampling": {
-    "Normal": 0,
-    "Jaundice": 0
-  },
   "counts": {
-    "test": {
-      "Jaundice": 31,
-      "Normal": 85
-    },
-    "train": {
-      "Jaundice": 780,
-      "Normal": 780
-    },
-    "validation": {
-      "Jaundice": 29,
-      "Normal": 83
-    }
+    "test_Jaundice": 30,
+    "test_Normal": 84,
+    "train_Jaundice": 527,
+    "train_Normal": 780,
+    "validation_Jaundice": 30,
+    "validation_Normal": 84
   },
-  "augmented_train_images": 1033,
-  "failed": 0
+  "colour_diagnostics_raw": {
+    "raw_skin_b_median": {
+      "normal_train": 144.97,
+      "normal_validation": 144.37,
+      "normal_test": 145.17,
+      "jaundice_train": 145.03,
+      "jaundice_validation": 144.65,
+      "jaundice_test": 144.09
+    },
+    "raw_bg_b_median": {
+      "normal_train": 131.59,
+      "normal_validation": 131.55,
+      "normal_test": 131.14,
+      "jaundice_train": 129.99,
+      "jaundice_validation": 129.44,
+      "jaundice_test": 129.23
+    },
+    "warning": [
+      "test: jaundice median skin b* (144.1) <= normal (145.2)"
+    ]
+  },
+  "preprocess_config_sha256": "25406d3f7799dfe5dd57a3b7ee6638445c469bb4e68ff777c51abef3bcf827d5",
+  "n_images": 1535
 }
