@@ -1,12 +1,12 @@
 {
   "box_margin": 0.08,
-  "clahe": true,
-  "clahe_blend": 0.5,
+  "clahe": false,
+  "clahe_blend": 0.7,
   "clahe_clip": 1.5,
   "clahe_grid": 8,
   "colour_normalisation": "none",
-  "crop_mode": "skin_box",
-  "denoise": true,
+  "crop_mode": "none",
+  "denoise": false,
   "gate": {
     "blur_min": 12.0,
     "bright_min_L": 235,
@@ -18,7 +18,7 @@
     0.8,
     1.3
   ],
-  "luma_normalize": true,
+  "luma_normalize": false,
   "luma_target": 140,
   "luma_tolerance": 20,
   "pad_color": [
@@ -26,7 +26,7 @@
     128,
     128
   ],
-  "reference_white_balance": true,
+  "reference_white_balance": false,
   "resize_mode": "pad",
   "sharpen": false,
   "size": 896,
@@ -36,7 +36,7 @@
       125
     ],
     "cr": [
-      140,
+      143,
       185
     ],
     "h_max": 19,
@@ -55,5 +55,5 @@
   ],
   "wb_percentile": 99,
   "white_balance": false,
-  "window_frac": 0.5
+  "window_frac": 0.6
 }
