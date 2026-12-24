@@ -1,0 +1,96 @@
+{
+  "val_auc": 0.8476,
+  "val_auc_ci95": [
+    0.7627,
+    0.9214
+  ],
+  "test_auc": 0.8607,
+  "test_auc_ci95": [
+    0.7829,
+    0.925
+  ],
+  "threshold": 0.178521,
+  "threshold_bootstrap_sd": 0.01239,
+  "threshold_method": "bootstrap p5 of val replicates reaching sens>=0.9",
+  "calibration": {
+    "type": "platt",
+    "coef": 2.6818795621656686,
+    "intercept": -1.5739220628424078
+  },
+  "tta": true,
+  "colour_baseline_test_auc": null,
+  "colour_baseline_test_auc_ci95": null,
+  "lighting_only_test_auc": null,
+  "dinov2_baseline_val_auc": 0.827,
+  "dinov2_baseline_test_auc": 0.8357,
+  "dinov2_baseline_test_auc_ci95": [
+    0.7381,
+    0.921
+  ],
+  "test_sensitivity_tuned": 1.0,
+  "test_sensitivity_tuned_ci95": [
+    1.0,
+    1.0
+  ],
+  "test_specificity_tuned": 0.5357,
+  "test_specificity_tuned_ci95": [
+    0.4286,
+    0.6429
+  ],
+  "test_precision_tuned": 0.4348,
+  "test_recall_tuned": 1.0,
+  "test_f1_tuned": 0.6061,
+  "test_macro_f1_tuned": 0.6519,
+  "test_precision_at_0.5": 0.8182,
+  "test_recall_at_0.5": 0.3,
+  "test_f1_at_0.5": 0.439,
+  "n_test": 114,
+  "n_val": 114,
+  "n_train": 1307,
+  "n_bootstrap": 2000,
+  "val_auc_by_epoch": [
+    0.7242,
+    0.7575,
+    0.823,
+    0.8401,
+    0.8476,
+    0.8377,
+    0.8385,
+    0.8361
+  ],
+  "val_auc_ci95_by_epoch": [
+    [
+      0.6099,
+      0.8254
+    ],
+    [
+      0.648,
+      0.8556
+    ],
+    [
+      0.7337,
+      0.9021
+    ],
+    [
+      0.7571,
+      0.9131
+    ],
+    [
+      0.7595,
+      0.9222
+    ],
+    [
+      0.7468,
+      0.9163
+    ],
+    [
+      0.7472,
+      0.9163
+    ],
+    [
+      0.7448,
+      0.9151
+    ]
+  ],
+  "best_epoch": 5
+}
