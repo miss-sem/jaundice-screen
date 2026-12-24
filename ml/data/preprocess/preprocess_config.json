@@ -4,7 +4,7 @@
   "clahe_blend": 0.5,
   "clahe_clip": 1.5,
   "clahe_grid": 8,
-  "colour_normalisation": "gray_world",
+  "colour_normalisation": "none",
   "crop_mode": "skin_box",
   "denoise": true,
   "gate": {

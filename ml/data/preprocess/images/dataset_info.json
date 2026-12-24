@@ -1,11 +1,11 @@
 {
-  "data_version": "v3",
-  "created": "2026-12-22T06:10:19+00:00",
+  "data_version": "v4",
+  "created": "2026-12-24T06:17:13+00:00",
   "split_mode": "file",
   "random_seed": 42,
   "train_frac": 0.7,
   "val_frac": 0.15,
-  "colour_normalisation": "gray_world",
+  "colour_normalisation": "none",
   "augmentation": {
     "applied_to": "train only",
     "copies_per_image": 1,
@@ -48,6 +48,6 @@
       "test: jaundice median skin b* (144.1) <= normal (145.2)"
     ]
   },
-  "preprocess_config_sha256": "25406d3f7799dfe5dd57a3b7ee6638445c469bb4e68ff777c51abef3bcf827d5",
+  "preprocess_config_sha256": "30a7e53bc5a8a9589043bd0166da5eb47d7e7f16c40e7cd3a479a6b06f6c632d",
   "n_images": 1535
 }
