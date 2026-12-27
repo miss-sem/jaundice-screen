@@ -1,0 +1,107 @@
+{
+  "labels": [
+    "Normal",
+    "Jaundice"
+  ],
+  "prompt": "Classify the provided newborn image into exactly one of these two classes: Normal or Jaundice. Reply with only the class name: Normal or Jaundice.",
+  "threshold": 0.1778594539097403,
+  "threshold_method": "bootstrap p50 of val replicates reaching sens>=0.9",
+  "calibration": {
+    "type": "platt",
+    "coef": 2.4055409731739257,
+    "intercept": -1.743730977036272
+  },
+  "tta": true,
+  "target_val_sensitivity": 0.9,
+  "max_side": 896,
+  "base_model": "unsloth/medgemma-4b-it-unsloth-bnb-4bit",
+  "preprocessed": true,
+  "colour_normalisation": "none",
+  "run_id": "20261226-2335_iter13",
+  "data_version": "v5",
+  "git_commit": "ed41b4595544a1ae3d7dd17b9e9e1e8aa69c0ec8",
+  "metrics": {
+    "val_auc": 0.7925,
+    "val_auc_ci95": [
+      0.694,
+      0.8822
+    ],
+    "test_auc": 0.8476,
+    "test_auc_ci95": [
+      0.7726,
+      0.9159
+    ],
+    "threshold": 0.177859,
+    "threshold_bootstrap_sd": 0.034963,
+    "threshold_method": "bootstrap p50 of val replicates reaching sens>=0.9",
+    "calibration": {
+      "type": "platt",
+      "coef": 2.4055409731739257,
+      "intercept": -1.743730977036272
+    },
+    "tta": true,
+    "colour_baseline_test_auc": 0.5012,
+    "colour_baseline_test_auc_ci95": [
+      0.5016,
+      0.6463
+    ],
+    "lighting_only_test_auc": 0.5864,
+    "dinov2_baseline_val_auc": 0.806,
+    "dinov2_baseline_test_auc": 0.827,
+    "dinov2_baseline_test_auc_ci95": [
+      0.7345,
+      0.9123
+    ],
+    "test_sensitivity_tuned": 1.0,
+    "test_sensitivity_tuned_ci95": [
+      0.8843,
+      1.0
+    ],
+    "test_specificity_tuned": 0.4762,
+    "test_specificity_tuned_ci95": [
+      0.366,
+      0.5881
+    ],
+    "test_precision_tuned": 0.4054,
+    "test_recall_tuned": 1.0,
+    "test_f1_tuned": 0.5769,
+    "test_macro_f1_tuned": 0.611,
+    "test_precision_at_0.5": 0.7143,
+    "test_recall_at_0.5": 0.1667,
+    "test_f1_at_0.5": 0.2703,
+    "n_test": 114,
+    "n_val": 114,
+    "n_train": 1307,
+    "n_bootstrap": 2000,
+    "val_auc_by_epoch": [
+      0.6786,
+      0.7472,
+      0.7794,
+      0.7901,
+      0.7925
+    ],
+    "val_auc_ci95_by_epoch": [
+      [
+        0.5587,
+        0.7877
+      ],
+      [
+        0.6436,
+        0.8437
+      ],
+      [
+        0.6781,
+        0.8722
+      ],
+      [
+        0.6921,
+        0.879
+      ],
+      [
+        0.6932,
+        0.8825
+      ]
+    ],
+    "best_epoch": 5
+  }
+}
