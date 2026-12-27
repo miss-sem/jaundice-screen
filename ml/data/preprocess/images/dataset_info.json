@@ -1,7 +1,7 @@
 {
   "data_version": "v5",
-  "created": "2026-12-24T22:50:59+00:00",
-  "split_mode": "file",
+  "created": "2026-12-27T13:11:32+00:00",
+  "split_mode": "patient",
   "random_seed": 42,
   "train_frac": 0.7,
   "val_frac": 0.15,
@@ -20,34 +20,35 @@
     "colour_changes": false
   },
   "counts": {
-    "test_Jaundice": 30,
-    "test_Normal": 84,
-    "train_Jaundice": 527,
-    "train_Normal": 780,
-    "validation_Jaundice": 30,
-    "validation_Normal": 84
+    "test_Jaundice": 29,
+    "test_Normal": 81,
+    "train_Jaundice": 532,
+    "train_Normal": 828,
+    "validation_Jaundice": 35,
+    "validation_Normal": 63
   },
   "colour_diagnostics_raw": {
     "raw_skin_b_median": {
-      "normal_train": 144.97,
-      "normal_validation": 144.37,
-      "normal_test": 145.17,
-      "jaundice_train": 145.03,
-      "jaundice_validation": 144.65,
-      "jaundice_test": 144.09
+      "normal_train": 144.82,
+      "normal_validation": 144.32,
+      "normal_test": 145.52,
+      "jaundice_train": 144.57,
+      "jaundice_validation": 145.04,
+      "jaundice_test": 145.23
     },
     "raw_bg_b_median": {
-      "normal_train": 131.59,
-      "normal_validation": 131.55,
-      "normal_test": 131.14,
-      "jaundice_train": 129.99,
-      "jaundice_validation": 129.44,
-      "jaundice_test": 129.23
+      "normal_train": 131.57,
+      "normal_validation": 131.72,
+      "normal_test": 130.98,
+      "jaundice_train": 129.25,
+      "jaundice_validation": 130.1,
+      "jaundice_test": 131.15
     },
     "warning": [
-      "test: jaundice median skin b* (144.1) <= normal (145.2)"
+      "train: jaundice median skin b* (144.6) <= normal (144.8)",
+      "test: jaundice median skin b* (145.2) <= normal (145.5)"
     ]
   },
   "preprocess_config_sha256": "9d415812fdb4073b7bf8d2ef91e3bf983c1aded24789a54c8a08cb974a6ae3fe",
-  "n_images": 1535
+  "n_images": 1568
 }
