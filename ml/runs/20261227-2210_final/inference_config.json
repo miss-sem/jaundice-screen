@@ -1,0 +1,185 @@
+{
+  "labels": [
+    "Normal",
+    "Jaundice"
+  ],
+  "prompt": "Classify the provided newborn image into exactly one of these two classes: Normal or Jaundice. Reply with only the class name: Normal or Jaundice.",
+  "threshold": 0.15648617286968786,
+  "threshold_method": "bootstrap p50 of val replicates reaching sens>=0.9",
+  "calibration": {
+    "type": "platt",
+    "coef": 2.387639147067752,
+    "intercept": -1.7541977233978385
+  },
+  "tta": true,
+  "target_val_sensitivity": 0.9,
+  "max_side": 896,
+  "base_model": "unsloth/medgemma-4b-it-unsloth-bnb-4bit",
+  "preprocessed": true,
+  "colour_normalisation": "none",
+  "run_id": "20261227-2210_final",
+  "data_version": "v5",
+  "git_commit": "03aa5a25a9b58a9b1042bbc2a3621c20309aff73",
+  "metrics": {
+    "val_auc": 0.7564,
+    "val_auc_ci95": [
+      0.6461,
+      0.8637
+    ],
+    "test_auc": 0.7521,
+    "test_auc_ci95": [
+      0.6423,
+      0.8526
+    ],
+    "threshold": 0.156486,
+    "threshold_bootstrap_sd": 0.010738,
+    "threshold_method": "bootstrap p50 of val replicates reaching sens>=0.9",
+    "calibration": {
+      "type": "platt",
+      "coef": 2.387639147067752,
+      "intercept": -1.7541977233978385
+    },
+    "tta": true,
+    "colour_baseline_test_auc": 0.6098,
+    "colour_baseline_test_auc_ci95": [
+      0.5049,
+      0.739
+    ],
+    "lighting_only_test_auc": 0.622,
+    "dinov2_baseline_val_auc": 0.6982,
+    "dinov2_baseline_test_auc": 0.8357,
+    "dinov2_baseline_test_auc_ci95": [
+      0.7525,
+      0.9041
+    ],
+    "test_sensitivity_tuned": 0.9062,
+    "test_sensitivity_tuned_ci95": [
+      0.7498,
+      0.9802
+    ],
+    "test_specificity_tuned": 0.2432,
+    "test_specificity_tuned_ci95": [
+      0.151,
+      0.3569
+    ],
+    "test_precision_tuned": 0.3412,
+    "test_recall_tuned": 0.9062,
+    "test_f1_tuned": 0.4957,
+    "test_macro_f1_tuned": 0.4373,
+    "test_precision_at_0.5": 0.5625,
+    "test_recall_at_0.5": 0.2812,
+    "test_f1_at_0.5": 0.375,
+    "n_test": 106,
+    "n_val": 121,
+    "n_train": 1314,
+    "n_bootstrap": 2000,
+    "val_auc_by_epoch": [
+      0.6637,
+      0.7205,
+      0.7447,
+      0.7527,
+      0.7564
+    ],
+    "val_auc_ci95_by_epoch": [
+      [
+        0.545,
+        0.7744
+      ],
+      [
+        0.6066,
+        0.8286
+      ],
+      [
+        0.6351,
+        0.8476
+      ],
+      [
+        0.637,
+        0.859
+      ],
+      [
+        0.6435,
+        0.8626
+      ]
+    ],
+    "best_epoch": 5,
+    "ensemble": {
+      "MedGemma": {
+        "val_auc": 0.7564102564102564,
+        "test_auc": 0.7521114864864865,
+        "test_auc_ci95": [
+          0.6423141891891891,
+          0.8526288006756756
+        ],
+        "threshold": 0.15648617286968786,
+        "sensitivity": [
+          0.90625,
+          0.7497730493162054,
+          0.9802328198267152
+        ],
+        "specificity": [
+          0.24324324324324326,
+          0.1509817937200214,
+          0.35691429658868995
+        ],
+        "precision": 0.3411764705882353
+      },
+      "DINOv2 probe": {
+        "val_auc": 0.6981684981684981,
+        "test_auc": 0.8357263513513513,
+        "test_auc_ci95": [
+          0.7533783783783784,
+          0.9041385135135135
+        ],
+        "threshold": 0.14864622348347512,
+        "sensitivity": [
+          1.0,
+          0.8911188393206471,
+          1.0
+        ],
+        "specificity": [
+          0.1891891891891892,
+          0.10747302135107852,
+          0.297005338264365
+        ],
+        "precision": 0.34782608695652173
+      },
+      "Ensemble (average)": {
+        "val_auc": 0.756043956043956,
+        "test_auc": 0.8543074324324325,
+        "test_auc_ci95": [
+          0.7761718750000001,
+          0.9223078547297298
+        ],
+        "threshold": 0.15153192946601146,
+        "sensitivity": [
+          1.0,
+          0.8911188393206471,
+          1.0
+        ],
+        "specificity": [
+          0.13513513513513514,
+          0.06675098126268342,
+          0.23450980079469794
+        ],
+        "precision": 0.3333333333333333
+      },
+      "ensemble_minus_MedGemma": {
+        "mean": 0.10151836993243243,
+        "ci95": [
+          0.03335092905405398,
+          0.17614020270270242
+        ],
+        "verdict": "clear gain"
+      },
+      "ensemble_minus_DINOv2 probe": {
+        "mean": 0.018325802364864863,
+        "ci95": [
+          -0.03759501689189197,
+          0.07770270270270274
+        ],
+        "verdict": "NOT distinguishable from zero"
+      }
+    }
+  }
+}
