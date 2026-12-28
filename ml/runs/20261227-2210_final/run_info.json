@@ -1,0 +1,79 @@
+{
+  "run_id": "20261227-2210_final",
+  "run_name": "final",
+  "notes": "final pipeline: data v5 (resize only, patient-level split) | MedGemma LoRA + DINOv2 probe + ensemble | outputs captured",
+  "finished_utc": "2026-12-28T03:32:03+00:00",
+  "github_repo": "miss-sem/jaundice-screen",
+  "git_ref": "main",
+  "git_commit": "03aa5a25a9b58a9b1042bbc2a3621c20309aff73",
+  "data_version": "v5",
+  "dataset_info": {
+    "data_version": "v5",
+    "created": "2026-12-27T16:26:10+00:00",
+    "split_mode": "patient",
+    "random_seed": 42,
+    "train_frac": 0.7,
+    "val_frac": 0.15,
+    "colour_normalisation": "none",
+    "augmentation": {
+      "applied_to": "train only",
+      "copies_per_image": 1,
+      "max_extra_per_image": 2,
+      "balance_mode": "upsample",
+      "rotate_90": true,
+      "mirror": true,
+      "crop_range": [
+        0.8,
+        1.0
+      ],
+      "colour_changes": false
+    },
+    "counts": {
+      "test_Jaundice": 32,
+      "test_Normal": 74,
+      "train_Jaundice": 528,
+      "train_Normal": 786,
+      "validation_Jaundice": 30,
+      "validation_Normal": 91
+    },
+    "colour_diagnostics_raw": {
+      "raw_skin_b_median": {
+        "normal_train": 145.24,
+        "normal_validation": 143.72,
+        "normal_test": 144.67,
+        "jaundice_train": 144.77,
+        "jaundice_validation": 145.14,
+        "jaundice_test": 143.21
+      },
+      "raw_bg_b_median": {
+        "normal_train": 131.57,
+        "normal_validation": 131.3,
+        "normal_test": 131.57,
+        "jaundice_train": 130.09,
+        "jaundice_validation": 130.36,
+        "jaundice_test": 128.12
+      },
+      "warning": [
+        "train: jaundice median skin b* (144.8) <= normal (145.2)",
+        "test: jaundice median skin b* (143.2) <= normal (144.7)"
+      ]
+    },
+    "preprocess_config_sha256": "9d415812fdb4073b7bf8d2ef91e3bf983c1aded24789a54c8a08cb974a6ae3fe",
+    "n_images": 1541
+  },
+  "base_model": "unsloth/medgemma-4b-it-unsloth-bnb-4bit",
+  "hyperparameters": {
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "batch_size": 2,
+    "grad_accum": 8,
+    "lora_r": 8,
+    "lora_alpha": 32,
+    "lora_dropout": 0.15,
+    "weight_decay": 0.05,
+    "seed": 42
+  },
+  "best_checkpoint": "checkpoint-415",
+  "hf_path": "https://huggingface.co/Anastasia10/jaundice-medgemma-final/tree/main/runs/20261227-2210_final",
+  "promoted_to_root": true
+}
