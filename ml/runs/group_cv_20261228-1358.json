@@ -1,0 +1,164 @@
+{
+  "stamp": "20261228-1358",
+  "git_commit": "8adab05741687d5c6b6c98f750799064ce930d8e",
+  "data_version": "v5",
+  "n_photos": 755,
+  "n_groups": 593,
+  "cv_table": [
+    {
+      "backbone": "clip-vit-l14",
+      "AUC": 0.877,
+      "95% CI (babies resampled)": "[0.839, 0.911]",
+      "AUC across repeats": "0.868 \u00b1 0.008"
+    },
+    {
+      "backbone": "siglip-base",
+      "AUC": 0.869,
+      "95% CI (babies resampled)": "[0.831, 0.902]",
+      "AUC across repeats": "0.860 \u00b1 0.014"
+    },
+    {
+      "backbone": "dinov2-large",
+      "AUC": 0.864,
+      "95% CI (babies resampled)": "[0.831, 0.896]",
+      "AUC across repeats": "0.853 \u00b1 0.006"
+    },
+    {
+      "backbone": "dinov2-small",
+      "AUC": 0.858,
+      "95% CI (babies resampled)": "[0.819, 0.896]",
+      "AUC across repeats": "0.847 \u00b1 0.004"
+    },
+    {
+      "backbone": "dinov2-base",
+      "AUC": 0.845,
+      "95% CI (babies resampled)": "[0.810, 0.879]",
+      "AUC across repeats": "0.835 \u00b1 0.012"
+    }
+  ],
+  "combinations": [
+    {
+      "name": "average of top 2: clip-vit-l14 + siglip-base",
+      "auc": 0.9016838600513073,
+      "ci": [
+        0.8701901276801498,
+        0.9291185517449189
+      ],
+      "diff_vs_best": 0.0248758255553736,
+      "diff_ci": [
+        0.003376167206819214,
+        0.047003539578462906
+      ],
+      "verdict": "clear gain"
+    },
+    {
+      "name": "average of top 3: clip-vit-l14 + siglip-base + dinov2-large",
+      "auc": 0.9090933900987938,
+      "ci": [
+        0.8778482286179129,
+        0.9353794542712456
+      ],
+      "diff_vs_best": 0.032285355602860055,
+      "diff_ci": [
+        0.008189805553836804,
+        0.06096113545278423
+      ],
+      "verdict": "clear gain"
+    },
+    {
+      "name": "average of all",
+      "auc": 0.9061868893619343,
+      "ci": [
+        0.8753785510624797,
+        0.9340507029452032
+      ],
+      "diff_vs_best": 0.02937885486600056,
+      "diff_ci": [
+        0.004380010180237986,
+        0.05992398089979224
+      ],
+      "verdict": "clear gain"
+    },
+    {
+      "name": "concatenated top 2 features",
+      "auc": 0.8997507414078562,
+      "ci": [
+        0.8667033882906441,
+        0.9274228305183879
+      ],
+      "diff_vs_best": 0.02294270691192246,
+      "diff_ci": [
+        -0.004704521395435993,
+        0.05082894592068795
+      ],
+      "verdict": "not distinguishable"
+    }
+  ],
+  "chosen": "average of top 3: clip-vit-l14 + siglip-base + dinov2-large",
+  "operating_points": [
+    {
+      "target": 0.95,
+      "threshold": 0.4328918322295805,
+      "sensitivity": 0.9543147208121827,
+      "specificity": 0.5627240143369175,
+      "spec_ci": [
+        0.5157699443413729,
+        0.6090623142014641
+      ],
+      "referred_share_in_dataset": 0.5721854304635762,
+      "ppv": {
+        "0.05": 0.10302927923503923,
+        "0.1": 0.19516442301252426,
+        "0.2": 0.35300293428809854
+      }
+    },
+    {
+      "target": 0.9,
+      "threshold": 0.5454746136865342,
+      "sensitivity": 0.9035532994923858,
+      "specificity": 0.7365591397849462,
+      "spec_ci": [
+        0.6931216931216931,
+        0.7761527793733896
+      ],
+      "referred_share_in_dataset": 0.4304635761589404,
+      "ppv": {
+        "0.05": 0.1529131930813108,
+        "0.1": 0.27593449181147645,
+        "0.2": 0.46162855549358617
+      }
+    },
+    {
+      "target": 0.85,
+      "threshold": 0.6116997792494482,
+      "sensitivity": 0.8527918781725888,
+      "specificity": 0.8100358422939068,
+      "spec_ci": [
+        0.7710404040404041,
+        0.8451255019555807
+      ],
+      "referred_share_in_dataset": 0.3629139072847682,
+      "ppv": {
+        "0.05": 0.1911184867747736,
+        "0.1": 0.3328008179436386,
+        "0.2": 0.5288144771875988
+      }
+    },
+    {
+      "target": 0.8,
+      "threshold": 0.6598233995584989,
+      "sensitivity": 0.8121827411167513,
+      "specificity": 0.8799283154121864,
+      "spec_ci": [
+        0.8469908433023188,
+        0.9095747085529606
+      ],
+      "referred_share_in_dataset": 0.30066225165562915,
+      "ppv": {
+        "0.05": 0.2625411323262592,
+        "0.1": 0.4290843029542801,
+        "0.2": 0.6283960697091697
+      }
+    }
+  ]
+}
