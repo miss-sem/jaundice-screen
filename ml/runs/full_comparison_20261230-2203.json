@@ -1,0 +1,454 @@
+{
+  "stamp": "20261230-2203",
+  "git_commit": "63aca7ffe9c092810357f63cc392964e13748a04",
+  "data_version": "v5",
+  "n_photos": 755,
+  "n_groups": 593,
+  "frozen_cv": [
+    {
+      "backbone": "medsiglip",
+      "AUC": 0.9,
+      "95% CI (babies resampled)": "[0.872, 0.925]",
+      "AUC across repeats": "0.892 \u00b1 0.006"
+    },
+    {
+      "backbone": "clip-vit-l14",
+      "AUC": 0.877,
+      "95% CI (babies resampled)": "[0.839, 0.911]",
+      "AUC across repeats": "0.868 \u00b1 0.008"
+    },
+    {
+      "backbone": "siglip-base",
+      "AUC": 0.869,
+      "95% CI (babies resampled)": "[0.831, 0.902]",
+      "AUC across repeats": "0.860 \u00b1 0.014"
+    },
+    {
+      "backbone": "dinov2-large",
+      "AUC": 0.864,
+      "95% CI (babies resampled)": "[0.831, 0.896]",
+      "AUC across repeats": "0.853 \u00b1 0.006"
+    },
+    {
+      "backbone": "dinov2-small",
+      "AUC": 0.858,
+      "95% CI (babies resampled)": "[0.819, 0.896]",
+      "AUC across repeats": "0.847 \u00b1 0.004"
+    },
+    {
+      "backbone": "dinov2-base",
+      "AUC": 0.845,
+      "95% CI (babies resampled)": "[0.810, 0.879]",
+      "AUC across repeats": "0.835 \u00b1 0.012"
+    }
+  ],
+  "frozen_combinations": [
+    {
+      "name": "average of top 2: medsiglip + clip-vit-l14",
+      "auc": 0.9171260666266396,
+      "ci": [
+        0.8905779595710179,
+        0.9407118036726035
+      ],
+      "diff_vs_best": 0.017293451958590222,
+      "diff_ci": [
+        -0.0005798736309308078,
+        0.03491556209103374
+      ],
+      "verdict": "not distinguishable"
+    },
+    {
+      "name": "average of top 3: medsiglip + clip-vit-l14 + siglip-base",
+      "auc": 0.9184587813620072,
+      "ci": [
+        0.8900200243470033,
+        0.9422182567239749
+      ],
+      "diff_vs_best": 0.01862616669395778,
+      "diff_ci": [
+        0.0009242122137717079,
+        0.03645647584141934
+      ],
+      "verdict": "clear gain"
+    },
+    {
+      "name": "average of all",
+      "auc": 0.9153430489602097,
+      "ci": [
+        0.8862268137560444,
+        0.941088165358532
+      ],
+      "diff_vs_best": 0.015510434292160258,
+      "diff_ci": [
+        -0.00467593071727612,
+        0.03652459712761068
+      ],
+      "verdict": "not distinguishable"
+    },
+    {
+      "name": "concatenated top 2 features",
+      "auc": 0.9175445299565163,
+      "ci": [
+        0.8926496068736658,
+        0.9390109056374334
+      ],
+      "diff_vs_best": 0.01771191528846683,
+      "diff_ci": [
+        0.0010819453676596037,
+        0.03398473381334204
+      ],
+      "verdict": "clear gain"
+    }
+  ],
+  "nested": {
+    "auc_repeats": [
+      0.9004876007495951,
+      0.9022433273292942,
+      0.9000691374197188
+    ],
+    "operating_points": [
+      {
+        "target": 0.95,
+        "sensitivity": 0.9238578680203046,
+        "sens_ci": [
+          0.875,
+          0.965859859446052
+        ],
+        "specificity": 0.6164874551971327,
+        "spec_ci": [
+          0.5684904133920534,
+          0.6611721611721612
+        ]
+      },
+      {
+        "target": 0.9,
+        "sensitivity": 0.8984771573604061,
+        "sens_ci": [
+          0.842391304347826,
+          0.9458128078817734
+        ],
+        "specificity": 0.7275985663082437,
+        "spec_ci": [
+          0.6830598777438177,
+          0.7688078214624271
+        ]
+      },
+      {
+        "target": 0.85,
+        "sensitivity": 0.868020304568528,
+        "sens_ci": [
+          0.8128335660282923,
+          0.9212975967540574
+        ],
+        "specificity": 0.7759856630824373,
+        "spec_ci": [
+          0.7357455438413987,
+          0.8155030368734344
+        ]
+      },
+      {
+        "target": 0.8,
+        "sensitivity": 0.8274111675126904,
+        "sens_ci": [
+          0.7634337860780984,
+          0.889381594622192
+        ],
+        "specificity": 0.8315412186379928,
+        "spec_ci": [
+          0.7936189079125979,
+          0.8661744826352304
+        ]
+      }
+    ],
+    "chosen": {
+      "average of top 3": 8,
+      "average of all": 6,
+      "average of top 2": 1
+    }
+  },
+  "comparison": [
+    {
+      "model": "fine-tuned SigLIP-base",
+      "auc": 0.9246748900363357,
+      "auc_ci": [
+        0.8929087718171191,
+        0.954401978055121
+      ],
+      "spec_at_90_sens": 0.8102409638554217,
+      "spec_ci": [
+        0.7638855177993527,
+        0.8580246913580247
+      ]
+    },
+    {
+      "model": "fine-tuned MedSigLIP",
+      "auc": 0.9123398355326066,
+      "auc_ci": [
+        0.8787085299669655,
+        0.9411259407248204
+      ],
+      "spec_at_90_sens": 0.7409638554216867,
+      "spec_ci": [
+        0.6892256097560975,
+        0.7913229623720249
+      ]
+    },
+    {
+      "model": "average of frozen ensemble + all fine-tuned",
+      "auc": 0.9071643717728054,
+      "auc_ci": [
+        0.8708472209736768,
+        0.9372585913993388
+      ],
+      "spec_at_90_sens": 0.713855421686747,
+      "spec_ci": [
+        0.6558646044624746,
+        0.7679112286784454
+      ]
+    },
+    {
+      "model": "frozen medsiglip",
+      "auc": 0.9052400076496462,
+      "auc_ci": [
+        0.8677715561224489,
+        0.9370230821181185
+      ],
+      "spec_at_90_sens": 0.7198795180722891,
+      "spec_ci": [
+        0.6666666666666666,
+        0.7752203502549324
+      ]
+    },
+    {
+      "model": "frozen ensemble (nested CV)",
+      "auc": 0.8998374450181679,
+      "auc_ci": [
+        0.8582753539885349,
+        0.935257957524197
+      ],
+      "spec_at_90_sens": 0.7198795180722891,
+      "spec_ci": [
+        0.6617199577106914,
+        0.7750018996960486
+      ]
+    },
+    {
+      "model": "frozen siglip-base",
+      "auc": 0.8420587110346147,
+      "auc_ci": [
+        0.7850425050552718,
+        0.8880573426155383
+      ],
+      "spec_at_90_sens": 0.5271084337349398,
+      "spec_ci": [
+        0.4666666666666667,
+        0.5875009272997033
+      ]
+    },
+    {
+      "model": "frozen dinov2-small",
+      "auc": 0.8374689233122968,
+      "auc_ci": [
+        0.7808212871270682,
+        0.8844156359934547
+      ],
+      "spec_at_90_sens": 0.5933734939759037,
+      "spec_ci": [
+        0.5342857142857143,
+        0.6511661416795121
+      ]
+    },
+    {
+      "model": "frozen clip-vit-l14",
+      "auc": 0.8369191049913941,
+      "auc_ci": [
+        0.7811008424600246,
+        0.8878690944773986
+      ],
+      "spec_at_90_sens": 0.5481927710843374,
+      "spec_ci": [
+        0.48484617516629713,
+        0.6096209416964133
+      ]
+    },
+    {
+      "model": "frozen dinov2-large",
+      "auc": 0.8366083381143622,
+      "auc_ci": [
+        0.7848736622936322,
+        0.8816560422689702
+      ],
+      "spec_at_90_sens": 0.5602409638554217,
+      "spec_ci": [
+        0.5,
+        0.6210276111557727
+      ]
+    },
+    {
+      "model": "frozen dinov2-base",
+      "auc": 0.8112449799196786,
+      "auc_ci": [
+        0.7579667954040212,
+        0.8623434398856575
+      ],
+      "spec_at_90_sens": 0.45180722891566266,
+      "spec_ci": [
+        0.39348991172761666,
+        0.5114975942261427
+      ]
+    },
+    {
+      "model": "fine-tuned MedGemma",
+      "auc": 0.8037507171543317,
+      "auc_ci": [
+        0.7520540758656723,
+        0.8495748870137422
+      ],
+      "spec_at_90_sens": 0.5060240963855421,
+      "spec_ci": [
+        0.44547384317301114,
+        0.5645878306421437
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "model": "frozen ensemble (nested CV)",
+      "reference": "fine-tuned MedGemma",
+      "diff": 0.09608672786383621,
+      "ci": [
+        0.05719252369983307,
+        0.13366238876712974
+      ],
+      "verdict": "clear gain"
+    },
+    {
+      "model": "fine-tuned SigLIP-base",
+      "reference": "fine-tuned MedGemma",
+      "diff": 0.12092417288200408,
+      "ci": [
+        0.07393917930372011,
+        0.17107078031796424
+      ],
+      "verdict": "clear gain"
+    },
+    {
+      "model": "fine-tuned MedSigLIP",
+      "reference": "fine-tuned MedGemma",
+      "diff": 0.1085891183782749,
+      "ci": [
+        0.07234546177725118,
+        0.14970542989517846
+      ],
+      "verdict": "clear gain"
+    },
+    {
+      "model": "average of frozen ensemble + all fine-tuned",
+      "reference": "fine-tuned MedGemma",
+      "diff": 0.10341365461847374,
+      "ci": [
+        0.07558449299807382,
+        0.1339449683466611
+      ],
+      "verdict": "clear gain"
+    },
+    {
+      "model": "fine-tuned SigLIP-base",
+      "reference": "frozen ensemble (nested CV)",
+      "diff": 0.02483744501816787,
+      "ci": [
+        -0.009839961222609203,
+        0.0601616648501838
+      ],
+      "verdict": "not distinguishable"
+    },
+    {
+      "model": "fine-tuned MedSigLIP",
+      "reference": "frozen ensemble (nested CV)",
+      "diff": 0.012502390514438688,
+      "ci": [
+        -0.010893586684433859,
+        0.03690409258996579
+      ],
+      "verdict": "not distinguishable"
+    },
+    {
+      "model": "fine-tuned MedGemma",
+      "reference": "frozen ensemble (nested CV)",
+      "diff": -0.09608672786383621,
+      "ci": [
+        -0.13366238876712974,
+        -0.05719252369983307
+      ],
+      "verdict": "clear loss"
+    },
+    {
+      "model": "average of frozen ensemble + all fine-tuned",
+      "reference": "frozen ensemble (nested CV)",
+      "diff": 0.0073269267546375305,
+      "ci": [
+        -0.010921503795594787,
+        0.02585558900756474
+      ],
+      "verdict": "not distinguishable"
+    }
+  ],
+  "photos_compared": 458,
+  "random_vs_grouped": [
+    {
+      "features_model": "colour values + random forest",
+      "random_auc": 0.7702181467532704,
+      "random_acc": 0.7836644591611478,
+      "grouped_auc": 0.7546015804571562,
+      "grouped_acc": 0.7673289183222959
+    },
+    {
+      "features_model": "colour values + gradient boosting",
+      "random_auc": 0.7697147778202306,
+      "random_acc": 0.7743929359823399,
+      "grouped_auc": 0.7442825173298401,
+      "grouped_acc": 0.7496688741721854
+    },
+    {
+      "features_model": "medsiglip embeddings + logistic regression",
+      "random_auc": 0.9133326055710205,
+      "random_acc": 0.8551876379690949,
+      "grouped_auc": 0.8910964345711357,
+      "grouped_acc": 0.8247240618101546
+    }
+  ],
+  "ensemble": {
+    "members": [
+      "medsiglip",
+      "clip-vit-l14",
+      "siglip-base"
+    ],
+    "thresholds": {
+      "0.95": 0.1570904976171199,
+      "0.9": 0.2102110995510463,
+      "0.85": 0.2777341895488967,
+      "0.8": 0.3413025859527905
+    }
+  },
+  "finished_folds": {
+    "siglip-base-ft": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "medsiglip-ft": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "medgemma": [
+      0,
+      1,
+      2
+    ]
+  }
+}
